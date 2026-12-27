@@ -457,7 +457,6 @@ footer {
 </header>
 
 <section class="cake-section" id="cakeSection">
-
   <h2 class="section-title">Make a Wish! 🎂</h2>
 
   <p class="section-subtitle">
@@ -475,7 +474,6 @@ footer {
       </div>
 
       <div class="cake-top"></div>
-
       <div class="cake-body">
         <div class="cake-icing"></div>
       </div>
@@ -535,36 +533,43 @@ footer {
 
   <div class="gallery">
 
+    <!-- PHOTO 1 -->
     <div class="photo" onclick="openPhoto(this)">
       <img src="assets/images/20251017_201839.jpg"
            alt="Memory 1" loading="lazy">
     </div>
 
+    <!-- PHOTO 2 -->
     <div class="photo" onclick="openPhoto(this)">
       <img src="assets/images/IMG-20261227-WA0014.jpg"
            alt="Memory 2" loading="lazy">
     </div>
 
+    <!-- PHOTO 3 -->
     <div class="photo" onclick="openPhoto(this)">
-      <img src="assets/images/IMG_0747.jpg"
+      <img src="assets/images/IMG_0409.jpg"
            alt="Memory 3" loading="lazy">
     </div>
 
+    <!-- PHOTO 4 -->
     <div class="photo" onclick="openPhoto(this)">
-      <img src="assets/images/IMG_0751.jpg"
+      <img src="assets/images/IMG_0747.jpg"
            alt="Memory 4" loading="lazy">
     </div>
 
+    <!-- PHOTO 5 -->
     <div class="photo" onclick="openPhoto(this)">
-      <img src="assets/images/IMG_0775.jpg"
+      <img src="assets/images/IMG_0751.jpg"
            alt="Memory 5" loading="lazy">
     </div>
 
+    <!-- PHOTO 6 -->
     <div class="photo" onclick="openPhoto(this)">
-      <img src="assets/images/IMG_1395.jpg"
+      <img src="assets/images/IMG_0775.jpg"
            alt="Memory 6" loading="lazy">
     </div>
 
+    <!-- PHOTO 7 -->
     <div class="photo" onclick="openPhoto(this)">
       <img src="assets/images/Screenshot_20261227-185913_Instagram.png"
            alt="Memory 7" loading="lazy">
@@ -700,7 +705,6 @@ function playBirthdayCelebration() {
   celebrationPlaying = true;
 
   startBackgroundMusic();
-
   backgroundMusic.volume = LOW_VOLUME;
 
   birthdayMusic.currentTime = 0;
@@ -777,7 +781,7 @@ async function startMicrophone() {
       !navigator.mediaDevices.getUserMedia) {
 
     status.textContent =
-      "Microphone requires HTTPS. Open the secure Cloudflare Pages link.";
+      "Microphone requires HTTPS. Open the secure Cloudflare link.";
 
     return;
   }
@@ -874,10 +878,8 @@ function detectBlow() {
 function stopMicrophone() {
 
   if (animationFrame) {
-
     cancelAnimationFrame(animationFrame);
     animationFrame = null;
-
   }
 
   if (microphoneStream) {
@@ -940,7 +942,7 @@ function openPhoto(element) {
   if (!image.complete || image.naturalWidth === 0) {
 
     alert(
-      "This image could not be displayed. HEIC images may need conversion to JPG."
+      "This image could not be displayed. Check the image filename and upload."
     );
 
     return;
@@ -963,7 +965,7 @@ document.querySelectorAll(".gallery img").forEach(image => {
 
     image.classList.add("broken");
 
-    image.alt = "Image format not supported - convert to JPG";
+    image.alt = "Image could not be loaded - check JPG filename";
 
   });
 
