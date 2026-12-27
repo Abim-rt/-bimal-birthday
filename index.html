@@ -1,1 +1,980 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4ed">
+<title>Happy Birthday Bimal! 🎂</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #fff8ef;
+  --pink: #f8dce0;
+  --rose: #b96776;
+  --dark: #593b40;
+  --gold: #d5a64a;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 90vh;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(140deg, #fff4e8, #f8dce0);
+}
+
+.eyebrow {
+  color: #a96a70;
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(43px, 10vw, 76px);
+  color: #9f5361;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #79585a;
+}
+
+.hero-heart {
+  font-size: 28px;
+  margin: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+  border: none;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-size: 15px;
+  margin: 8px;
+  transition: transform .2s;
+}
+
+.primary-btn {
+  background: #b96776;
+  color: white;
+  box-shadow: 0 7px 18px #b9677633;
+}
+
+.secondary-btn {
+  background: white;
+  color: #9f5361;
+  border: 1px solid #e8c4c6;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+section {
+  padding: 65px 18px;
+  text-align: center;
+}
+
+.section-title {
+  color: #9f5361;
+  font-size: clamp(30px, 6vw, 43px);
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  color: #927477;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* Cake */
+
+.cake-section {
+  background: #fffaf5;
+}
+
+.cake-area {
+  width: 100%;
+  max-width: 430px;
+  margin: auto;
+  padding: 25px 10px;
+}
+
+.cake {
+  position: relative;
+  width: 260px;
+  height: 230px;
+  margin: auto;
+}
+
+.candle-row {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 28px;
+  z-index: 4;
+}
+
+.candle {
+  width: 13px;
+  height: 57px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(
+    45deg,
+    white 0 7px,
+    #e9a1a8 7px 13px
+  );
+  position: relative;
+}
+
+.flame {
+  position: absolute;
+  width: 17px;
+  height: 25px;
+  left: -2px;
+  top: -27px;
+  background: radial-gradient(
+    ellipse at 50% 70%,
+    #fff7a6 0 20%,
+    #ffb12e 45%,
+    #ff702f 75%
+  );
+  border-radius: 50% 50% 45% 45%;
+  animation: flicker .45s infinite alternate;
+  filter: drop-shadow(0 0 8px #ffb52d);
+}
+
+@keyframes flicker {
+  from { transform: rotate(-5deg) scale(.95); }
+  to { transform: rotate(5deg) scale(1.08); }
+}
+
+.cake-top {
+  position: absolute;
+  bottom: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 210px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffe0bd;
+  border: 5px solid #e7a6a0;
+  z-index: 2;
+}
+
+.cake-body {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 210px;
+  height: 105px;
+  border-radius: 12px 12px 24px 24px;
+  background: linear-gradient(90deg, #e99a91, #f7c2a9, #e99a91);
+  border-bottom: 8px solid #d77f7d;
+}
+
+.cake-icing {
+  position: absolute;
+  top: -8px;
+  left: 0;
+  width: 100%;
+  height: 27px;
+  background: #fff0d8;
+  border-radius: 50%;
+}
+
+.cake-decoration {
+  position: absolute;
+  bottom: 48px;
+  left: 0;
+  width: 100%;
+  color: #fff7e9;
+  font-size: 23px;
+  letter-spacing: 8px;
+  z-index: 3;
+}
+
+.cake-plate {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 270px;
+  height: 16px;
+  border-radius: 50%;
+  background: #e6c6a6;
+}
+
+.candles-out .flame {
+  display: none;
+}
+
+.cake-message {
+  min-height: 35px;
+  margin-top: 12px;
+  color: #a65c68;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.mic-status {
+  color: #9a7777;
+  font-size: 13px;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+/* Surprise */
+
+.surprise {
+  display: none;
+  padding: 35px 15px;
+  background: #fff0e8;
+}
+
+.surprise.show {
+  display: block;
+  animation: appear .7s ease;
+}
+
+.surprise h2 {
+  color: #a95768;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.surprise p {
+  line-height: 1.8;
+  color: #79585a;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Gallery */
+
+.gallery-section {
+  background: linear-gradient(180deg, #fff4ed, #fffaf5);
+}
+
+.gallery {
+  max-width: 950px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.photo {
+  border: 7px solid white;
+  border-radius: 13px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 5px 18px #8b5a5a18;
+  aspect-ratio: 1 / 1;
+  cursor: pointer;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo img.broken {
+  object-fit: contain;
+  padding: 12px;
+}
+
+.photo-label {
+  font-size: 12px;
+  color: #a65c68;
+  padding: 5px;
+}
+
+/* Message */
+
+.message-section {
+  background: #fffaf5;
+}
+
+.message-card {
+  max-width: 700px;
+  margin: auto;
+  padding: 35px 25px;
+  border: 1px solid #efd8d2;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 10px 30px #9c6b6b12;
+}
+
+.message-card p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #76575a;
+}
+
+.signature {
+  margin-top: 22px;
+  color: #b96776;
+  font-style: italic;
+  font-size: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 28px 15px;
+  background: #f7e4df;
+  color: #93666b;
+  font-size: 14px;
+}
+
+/* Photo viewer */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  background: #211719ed;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.lightbox.show {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.close-lightbox {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  color: white;
+  font-size: 35px;
+  background: none;
+  border: none;
+}
+
+/* Confetti */
+
+.confetti {
+  position: fixed;
+  top: -15px;
+  z-index: 30;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: .2;
+  }
+}
+
+@media (max-width: 650px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  section {
+    padding: 52px 14px;
+  }
+
+  .message-card {
+    padding: 27px 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="eyebrow">A special day for someone special</div>
+
+  <h1>Happy Birthday<br>Bimal! 🎂</h1>
+
+  <p class="subtitle">
+    Today is all about you. May your life be filled with happiness,
+    laughter, beautiful memories and endless adventures.
+  </p>
+
+  <div class="hero-heart">🤍 ✨ 🤍</div>
+
+  <button class="primary-btn" onclick="goToCake()">
+    Open Your Birthday Surprise 🎁
+  </button>
+</header>
+
+<section class="cake-section" id="cakeSection">
+
+  <h2 class="section-title">Make a Wish! 🎂</h2>
+
+  <p class="section-subtitle">
+    Close your eyes, make a wish, and blow out your candles!
+  </p>
+
+  <div class="cake-area">
+
+    <div class="cake" id="cake">
+
+      <div class="candle-row">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+      </div>
+
+      <div class="cake-top"></div>
+
+      <div class="cake-body">
+        <div class="cake-icing"></div>
+      </div>
+
+      <div class="cake-decoration">♥ ♥ ♥</div>
+      <div class="cake-plate"></div>
+
+    </div>
+
+    <div class="cake-message" id="cakeMessage">
+      Your birthday wish is waiting... ✨
+    </div>
+
+    <div style="margin-top:25px">
+
+      <button class="primary-btn" id="micButton"
+        onclick="startMicrophone()">
+        🎤 Blow with Microphone
+      </button>
+
+      <button class="secondary-btn" id="manualButton"
+        onclick="blowCandles()">
+        🌬️ Blow Candles
+      </button>
+
+    </div>
+
+    <p class="mic-status" id="micStatus">
+      Allow microphone access to blow the candles with your breath.
+    </p>
+
+  </div>
+</section>
+
+<section class="surprise" id="surprise">
+
+  <h2>🎉 You Did It, Bimal! 🎉</h2>
+
+  <p>
+    Your candles are gone, but may your happiness keep shining forever.
+    Keep smiling, keep dreaming and never stop being awesome!
+  </p>
+
+  <br>
+
+  <p>Here's to another amazing year! 🥳</p>
+
+</section>
+
+<section class="gallery-section">
+
+  <h2 class="section-title">Our Little Memories 📸</h2>
+
+  <p class="section-subtitle">
+    A few moments worth remembering forever.
+  </p>
+
+  <div class="gallery">
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/20251017_201839.jpg"
+           alt="Memory 1" loading="lazy">
+    </div>
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/IMG-20261227-WA0014.jpg"
+           alt="Memory 2" loading="lazy">
+    </div>
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/IMG_0747.HEIC"
+           alt="Memory 3" loading="lazy">
+    </div>
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/IMG_0751.HEIC"
+           alt="Memory 4" loading="lazy">
+    </div>
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/IMG_0775.HEIC"
+           alt="Memory 5" loading="lazy">
+    </div>
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/IMG_1395.HEIC"
+           alt="Memory 6" loading="lazy">
+    </div>
+
+    <div class="photo" onclick="openPhoto(this)">
+      <img src="assets/images/Screenshot_20261227-185913_Instagram.png"
+           alt="Memory 7" loading="lazy">
+    </div>
+
+  </div>
+
+</section>
+
+<section class="message-section">
+
+  <h2 class="section-title">A Little Message for You 🤍</h2>
+
+  <p class="section-subtitle">Some words from the heart.</p>
+
+  <div class="message-card">
+
+    <p>
+      Happy Birthday, bro! ❤️
+
+      <br><br>
+
+      Life gives us many people, but only a few become unforgettable
+      parts of our journey. I'm grateful for all the laughs, memories,
+      silly moments and experiences we've shared.
+
+      <br><br>
+
+      I hope this new chapter brings you success, peace, good health
+      and everything you've been working towards.
+
+      <br><br>
+
+      Never change your beautiful spirit. Keep chasing your dreams
+      and remember that there are better days waiting ahead.
+
+      <br><br>
+
+      Have the best birthday ever!
+    </p>
+
+    <div class="signature">
+      Your friend, always ❤️
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  Made with ❤️ just for Bimal · Happy Birthday!
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closePhoto()">
+
+  <button class="close-lightbox"
+    aria-label="Close">&times;</button>
+
+  <img id="lightboxImage" src="" alt="Memory">
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+  <source
+    src="assets/music/YTSave.to_YouTube_Media_V2DxJW6ytSs_Flipsyde-Happy-Birthday-ft-Piper_007_vbr.mp3"
+    type="audio/mpeg">
+</audio>
+
+<!-- SHORT BIRTHDAY CELEBRATION MUSIC -->
+<audio id="birthdayMusic" preload="auto">
+  <source
+    src="assets/music/YTSave.to_YouTube_Media_VY3-fF9ZeB4_HAPPY-BIRTHDAY-jib-jab-best-funny-birthday-wish-ever-INSTAGRAM-poli-the-baker_006_vbr.mp3"
+    type="audio/mpeg">
+</audio>
+
+<script>
+const backgroundMusic = document.getElementById("backgroundMusic");
+const birthdayMusic = document.getElementById("birthdayMusic");
+
+const NORMAL_VOLUME = 0.65;
+const LOW_VOLUME = 0.15;
+
+let musicStarted = false;
+let candlesBlown = false;
+let celebrationPlaying = false;
+
+let microphoneStream = null;
+let audioContext = null;
+let analyser = null;
+let microphoneSource = null;
+let animationFrame = null;
+let blowDetectedAt = 0;
+
+function startBackgroundMusic() {
+
+  if (musicStarted) return;
+
+  musicStarted = true;
+  backgroundMusic.volume = NORMAL_VOLUME;
+
+  backgroundMusic.play().catch(() => {
+    musicStarted = false;
+  });
+}
+
+// Start music after the visitor's first interaction.
+document.addEventListener(
+  "pointerdown",
+  startBackgroundMusic,
+  { once: true }
+);
+
+document.addEventListener(
+  "keydown",
+  startBackgroundMusic,
+  { once: true }
+);
+
+function goToCake() {
+
+  startBackgroundMusic();
+
+  document.getElementById("cakeSection").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function playBirthdayCelebration() {
+
+  if (celebrationPlaying) return;
+
+  celebrationPlaying = true;
+
+  startBackgroundMusic();
+
+  backgroundMusic.volume = LOW_VOLUME;
+
+  birthdayMusic.currentTime = 0;
+
+  birthdayMusic.play().then(() => {
+
+    document.getElementById("cakeMessage").textContent =
+      "Happy Birthday to you! 🎶🎉";
+
+  }).catch(() => {
+
+    celebrationPlaying = false;
+    backgroundMusic.volume = NORMAL_VOLUME;
+
+    document.getElementById("cakeMessage").textContent =
+      "Your candles are out! Happy Birthday! 🎉";
+
+  });
+}
+
+// Restore background music after the short song ends.
+birthdayMusic.addEventListener("ended", () => {
+
+  celebrationPlaying = false;
+  backgroundMusic.volume = NORMAL_VOLUME;
+
+});
+
+birthdayMusic.addEventListener("error", () => {
+
+  celebrationPlaying = false;
+  backgroundMusic.volume = NORMAL_VOLUME;
+
+});
+
+function blowCandles() {
+
+  if (candlesBlown) return;
+
+  candlesBlown = true;
+
+  document.getElementById("cake").classList.add("candles-out");
+
+  document.getElementById("cakeMessage").textContent =
+    "Wish made! May all your dreams come true! ✨";
+
+  document.getElementById("surprise").classList.add("show");
+
+  document.getElementById("micStatus").textContent =
+    "Candles blown out! Happy Birthday! ❤️";
+
+  stopMicrophone();
+
+  playBirthdayCelebration();
+
+  createConfetti();
+
+  document.getElementById("surprise").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+async function startMicrophone() {
+
+  if (candlesBlown) return;
+
+  startBackgroundMusic();
+
+  const status = document.getElementById("micStatus");
+  const button = document.getElementById("micButton");
+
+  if (!navigator.mediaDevices ||
+      !navigator.mediaDevices.getUserMedia) {
+
+    status.textContent =
+      "Microphone requires HTTPS. Open the secure Cloudflare Pages link.";
+
+    return;
+  }
+
+  try {
+
+    button.disabled = true;
+
+    status.textContent = "Requesting microphone permission...";
+
+    microphoneStream =
+      await navigator.mediaDevices.getUserMedia({
+        audio: {
+          echoCancellation: false,
+          noiseSuppression: false,
+          autoGainControl: false
+        }
+      });
+
+    audioContext = new (
+      window.AudioContext || window.webkitAudioContext
+    )();
+
+    await audioContext.resume();
+
+    analyser = audioContext.createAnalyser();
+    analyser.fftSize = 1024;
+
+    microphoneSource =
+      audioContext.createMediaStreamSource(microphoneStream);
+
+    microphoneSource.connect(analyser);
+
+    status.textContent =
+      "Microphone ready! Blow towards your phone's microphone.";
+
+    detectBlow();
+
+  } catch (error) {
+
+    status.textContent =
+      "Microphone permission unavailable. Use the manual blow button.";
+
+    button.disabled = false;
+
+    stopMicrophone();
+
+  }
+}
+
+function detectBlow() {
+
+  if (!analyser || candlesBlown) return;
+
+  const data = new Uint8Array(analyser.fftSize);
+
+  analyser.getByteTimeDomainData(data);
+
+  let sum = 0;
+
+  for (let i = 0; i < data.length; i++) {
+
+    const value = (data[i] - 128) / 128;
+
+    sum += value * value;
+
+  }
+
+  const volume = Math.sqrt(sum / data.length);
+  const now = Date.now();
+
+  if (volume > 0.16) {
+
+    if (!blowDetectedAt) {
+      blowDetectedAt = now;
+    }
+
+    if (now - blowDetectedAt > 450) {
+
+      blowCandles();
+      return;
+
+    }
+
+  } else {
+
+    blowDetectedAt = 0;
+
+  }
+
+  animationFrame = requestAnimationFrame(detectBlow);
+}
+
+function stopMicrophone() {
+
+  if (animationFrame) {
+
+    cancelAnimationFrame(animationFrame);
+    animationFrame = null;
+
+  }
+
+  if (microphoneStream) {
+
+    microphoneStream.getTracks().forEach(track => track.stop());
+    microphoneStream = null;
+
+  }
+
+  if (audioContext) {
+
+    audioContext.close().catch(() => {});
+    audioContext = null;
+
+  }
+
+  analyser = null;
+  microphoneSource = null;
+
+  const button = document.getElementById("micButton");
+
+  if (button) button.disabled = false;
+}
+
+function createConfetti() {
+
+  const symbols = ["🎉", "✨", "❤️", "🎊", "🌸", "⭐"];
+
+  for (let i = 0; i < 65; i++) {
+
+    const piece = document.createElement("div");
+
+    piece.className = "confetti";
+
+    piece.textContent =
+      symbols[Math.floor(Math.random() * symbols.length)];
+
+    piece.style.left = Math.random() * 100 + "vw";
+
+    piece.style.fontSize =
+      (14 + Math.random() * 16) + "px";
+
+    piece.style.animationDuration =
+      (3 + Math.random() * 4) + "s";
+
+    piece.style.animationDelay =
+      Math.random() * 1.5 + "s";
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 8500);
+
+  }
+}
+
+function openPhoto(element) {
+
+  const image = element.querySelector("img");
+
+  if (!image.complete || image.naturalWidth === 0) {
+
+    alert(
+      "This image could not be displayed. HEIC images may need conversion to JPG."
+    );
+
+    return;
+  }
+
+  document.getElementById("lightboxImage").src = image.src;
+
+  document.getElementById("lightbox").classList.add("show");
+}
+
+function closePhoto() {
+
+  document.getElementById("lightbox").classList.remove("show");
+
+}
+
+document.querySelectorAll(".gallery img").forEach(image => {
+
+  image.addEventListener("error", () => {
+
+    image.classList.add("broken");
+
+    image.alt = "Image format not supported - convert to JPG";
+
+  });
+
+});
+
+document.addEventListener("keydown", event => {
+
+  if (event.key === "Escape") closePhoto();
+
+});
+</script>
+
+</body>
+</html>
